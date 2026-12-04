@@ -2380,6 +2380,8 @@
 0.0.0.0 copilot.cloud.microsoft
 0.0.0.0 hatchjs.com
 0.0.0.0 rustfaq.com
+0.0.0.0 museagent.com
+0.0.0.0 connect.museagent.com
 
 # [I'm too Lazy to Sort - WWW Version]
 0.0.0.0 www.ai.google.com
