@@ -3728,6 +3728,13 @@ secure.newegg.com##div.quicknav-col-chips.quicknav-col:nth-of-type(2)
 secure.newegg.com##div.fyb-col:nth-of-type(1) > a.fyb-item:nth-of-type(2)
 secure.newegg.com###trendingBanner_806875
 
+! // Yahoo Japan
+yahoo.co.jp##li:nth-of-type(2) > .ygDfdPUPK5OPiqKG4UtuU > ._3tGRl6x9iIWRiFTkKl3kcR.fQMqQTGJTbIMxjQwZA2zk > ._2n9xMCYzZ6JYW3o0ool3t-
+yahoo.co.jp##.m4wO0W1Qp4Rm8IpDS5ZjR > .ult__mods
+yahoo.co.jp##.sw-Card__section--noFollowingDivider.sw-Card__section--noDivider.sw-Card__section
+yahoo.co.jp##.util-Margin--Bottom4.sw-Iterable--fullWidth.sw-Iterable--divider.sw-Iterable.sw-Card__section
+yahoo.co.jp##.sw-AiButton--fullWidth.AnswerRelatedQuestionsInternal__aiButtonMore.sw-AiButton--buttonLevel1.sw-AiButton > .sw-AiButton__button
+
 ! // Miscellaneous Filters
 stackoverflow.com##.-link__with-icon.nav-links--link.js-left-sidebar-focus-restore.js-gps-track.js-disable-sofa-new-link.ai-center.pl8.h32.s-block-link
 stackoverflow.com##.-link__with-icon.nav-links--link.js-gps-track.js-ch-popover-controller.js-disable-chat-new-link.ai-center.pl8.s-block-link
@@ -3759,6 +3766,7 @@ microsoft.com###carousel-item-9 > .with-hover
 microsoft.com###carousel-item-13 > .with-hover
 reddit.com###search-results-page-tab-ai_search
 reddit.com##path[d="m15.11 8.7-1.63-.34c-.93-.19-1.65-.91-1.84-1.84l-.34-1.63c-.23-1.12-1.16-1.87-2.3-1.87s-2.07.75-2.3 1.87l-.34 1.63c-.19.93-.92 1.65-1.84 1.84l-1.63.34c-1.12.23-1.87 1.16-1.87 2.3s.75 2.07 1.87 2.3l1.63.34c.93.19 1.65.91 1.84 1.84l.34 1.63c.23 1.12 1.16 1.87 2.3 1.87s2.07-.75 2.3-1.87l.34-1.63c.19-.93.92-1.65 1.84-1.84l1.63-.34c1.12-.23 1.87-1.16 1.87-2.3s-.75-2.07-1.87-2.3Zm-.37 2.84-1.63.34c-1.63.34-2.9 1.61-3.24 3.24l-.34 1.63c-.08.4-.4.44-.54.44s-.46-.04-.54-.44l-.34-1.63a4.178 4.178 0 00-3.24-3.24l-1.63-.34c-.39-.08-.44-.4-.44-.54s.04-.46.44-.54l1.63-.34c1.63-.34 2.9-1.61 3.24-3.24l.34-1.63c.08-.4.4-.44.54-.44s.46.04.54.44l.34 1.63c.34 1.63 1.61 2.9 3.24 3.24l1.63.34c.39.08.44.4.44.54s-.04.46-.44.54ZM18 3.1h-1.1V2c0-.5-.4-.9-.9-.9s-.9.4-.9.9v1.1H14c-.5 0-.9.4-.9.9s.4.9.9.9h1.1V6c0 .5.4.9.9.9s.9-.4.9-.9V4.9H18c.5 0 .9-.4.9-.9s-.4-.9-.9-.9Z"]:upward(5)
+developer.roku.com##.rm-AskAi-fab
 
 ! /////////////////
 ! /////////////////
