@@ -3735,6 +3735,17 @@ yahoo.co.jp##.sw-Card__section--noFollowingDivider.sw-Card__section--noDivider.s
 yahoo.co.jp##.util-Margin--Bottom4.sw-Iterable--fullWidth.sw-Iterable--divider.sw-Iterable.sw-Card__section
 yahoo.co.jp##.sw-AiButton--fullWidth.AnswerRelatedQuestionsInternal__aiButtonMore.sw-AiButton--buttonLevel1.sw-AiButton > .sw-AiButton__button
 
+! // DuckDuckGo
+duckduckgo.com##button.inline-ai-search-box-module-scss-module__eJ3y5G__chip.search-toggle-box-module-scss-module__ul1rLa__chip:nth-of-type(2)
+duckduckgo.com##.sidemenu-promo-module-scss-module__TMgCkG__root
+duckduckgo.com##section.side-menu-module-scss-module__adZokG__section:nth-of-type(3) > .side-menu-module-scss-module__adZokG__sectionLinks > li:nth-of-type(2) > .side-menu-module-scss-module__adZokG__link
+duckduckgo.com##.ngHaXH7OCid7iWQw8fzE
+duckduckgo.com##.cta-cards-module-scss-module__XCwFQG__cards
+duckduckgo.com##div.product-showcase-chip-module-scss-module__Wr_QMG__left.product-showcase-chip-module-scss-module__Wr_QMG__root:nth-of-type(2)
+duckduckgo.com##tr:nth-of-type(2)
+duckduckgo.com##.feature-card-module-scss-module__-vVNVW__root.motif-mandarin.card-module-scss-module__LUegxq__radiusXxl.card-module-scss-module__LUegxq__primary.card-module-scss-module__LUegxq__card
+duckduckgo.com##tbody:nth-of-type(3) > tr:nth-of-type(5)
+
 ! // Miscellaneous Filters
 stackoverflow.com##.-link__with-icon.nav-links--link.js-left-sidebar-focus-restore.js-gps-track.js-disable-sofa-new-link.ai-center.pl8.h32.s-block-link
 stackoverflow.com##.-link__with-icon.nav-links--link.js-gps-track.js-ch-popover-controller.js-disable-chat-new-link.ai-center.pl8.s-block-link
