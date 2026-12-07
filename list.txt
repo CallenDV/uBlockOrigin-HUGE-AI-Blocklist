@@ -3703,6 +3703,7 @@ x.com###.r-1wtj0ep.r-1cmwbt1.r-18u37iz.r-1awozwy.css-g5y9jx > .r-1h0z5md.r-18u37
 x.com##a.r-1loqt21.r-1ny4l3l.r-13qz1uu.r-cnw61z.r-1habvwh.r-16y2uox.r-eqz5dr.r-6koalj.css-g5y9jx:nth-of-type(6)
 x.com##.r-1cmwbt1.r-18u37iz.css-g5y9jx > button.r-1ny4l3l.r-6416eg.r-o7ynqc.r-1loqt21.r-1qi8awa.r-2yi16.r-lrvibr.r-rs99b7.r-1phboty.r-sdzlij.css-g5y9jx:nth-of-type(1)
 x.com##a.r-1loqt21.r-1ny4l3l.r-6416eg.r-o7ynqc.r-1mmae3n.r-16x9es5.r-1wtj0ep.css-g5y9jx:nth-of-type(12)
+x.com##a.r-1loqt21.r-1ny4l3l.r-13qz1uu.r-cnw61z.r-1habvwh.r-16y2uox.r-eqz5dr.r-6koalj.css-g5y9jx:nth-of-type(7)
 
 ! // Whatsapp
 web.whatsapp.com##.x129bwdz.x1cy8zhl.xdt5ytf.x1nhvcw1.x2lwn1j.xeuugli.x12fk4p8.x1oa3qoh.xozqiw3.x78zum5.x1g77sc7.xdl72j9.xs83m0k.x1c4vz4f > div:nth-of-type(4)
